@@ -57,9 +57,9 @@ const Cars = () => {
 
   const clearFilters = () => {
     setSearch('');
-    setCarType('');
-    setFuelType('');
-    setLocation('');
+    setCarType('all');
+    setFuelType('all');
+    setLocation('all');
     setPriceRange([0, 500]);
     setSearchParams({});
   };
