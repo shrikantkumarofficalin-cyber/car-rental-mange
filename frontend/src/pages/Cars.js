@@ -64,7 +64,7 @@ const Cars = () => {
     setSearchParams({});
   };
 
-  const activeFilterCount = [search, carType, fuelType, location].filter(Boolean).length + 
+  const activeFilterCount = [search, carType === 'all' ? '' : carType, fuelType === 'all' ? '' : fuelType, location === 'all' ? '' : location].filter(Boolean).length + 
     (priceRange[0] > 0 || priceRange[1] < 500 ? 1 : 0);
 
   return (
