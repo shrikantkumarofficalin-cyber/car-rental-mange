@@ -36,9 +36,9 @@ const Cars = () => {
     try {
       const params = {};
       if (search) params.search = search;
-      if (carType) params.car_type = carType;
-      if (fuelType) params.fuel_type = fuelType;
-      if (location) params.location = location;
+      if (carType && carType !== 'all') params.car_type = carType;
+      if (fuelType && fuelType !== 'all') params.fuel_type = fuelType;
+      if (location && location !== 'all') params.location = location;
       if (priceRange[0] > 0) params.min_price = priceRange[0];
       if (priceRange[1] < 500) params.max_price = priceRange[1];
       
