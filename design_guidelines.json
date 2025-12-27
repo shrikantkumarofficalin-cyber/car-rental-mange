@@ -1,0 +1,181 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Velocity",
+      "archetype": "Swiss High-Contrast & Automotive",
+      "vibe": "Precision, Speed, Trust, Control",
+      "principles": [
+        "Fusion: Swiss Typography x Automotive Dashboard",
+        "Emotion: Confidence & Freedom",
+        "Content: The Car is the Hero",
+        "Contrast: Stark Black/White with Electric Accents"
+      ]
+    },
+    "typography": {
+      "fonts": {
+        "heading": {
+          "family": "Chivo",
+          "url": "https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;700;900&display=swap",
+          "usage": "Headings, Hero Text, Big Numbers",
+          "weights": ["300", "700", "900"]
+        },
+        "body": {
+          "family": "Manrope",
+          "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap",
+          "usage": "Body text, UI elements, Data tables",
+          "weights": ["400", "500", "600"]
+        }
+      },
+      "rules": [
+        "Headings > 32px must use tracking-tight",
+        "Overlines must be uppercase, text-xs, tracking-widest",
+        "Line height: leading-none for headings, leading-relaxed for body"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "light": {
+          "background": "0 0% 100%",
+          "foreground": "222 47% 11%",
+          "primary": "221 83% 53%",
+          "primary_foreground": "210 40% 98%",
+          "secondary": "210 40% 96.1%",
+          "secondary_foreground": "222 47% 11%",
+          "accent": "262 83% 58%",
+          "accent_foreground": "210 40% 98%",
+          "muted": "210 40% 96.1%",
+          "muted_foreground": "215.4 16.3% 46.9%",
+          "card": "0 0% 100%",
+          "card_foreground": "222 47% 11%",
+          "border": "214.3 31.8% 91.4%"
+        },
+        "dark": {
+          "background": "222 47% 11%",
+          "foreground": "210 40% 98%",
+          "primary": "217 91% 60%",
+          "primary_foreground": "222 47% 11%",
+          "secondary": "217.2 32.6% 17.5%",
+          "secondary_foreground": "210 40% 98%",
+          "accent": "262 83% 58%",
+          "accent_foreground": "210 40% 98%",
+          "muted": "217.2 32.6% 17.5%",
+          "muted_foreground": "215 20.2% 65.1%",
+          "card": "222 47% 11%",
+          "card_foreground": "210 40% 98%",
+          "border": "217.2 32.6% 17.5%"
+        }
+      },
+      "usage": {
+        "primary": "Main CTAs, Active States, Brand Highlights",
+        "accent": "Special Features, 'Premium' tags, Discount badges",
+        "background": "Stark white or Deep Asphalt Blue - NO gradients",
+        "text": "High contrast always. No light grey text on white."
+      }
+    },
+    "spacing": {
+      "scale": "Generous",
+      "base_padding": "p-6 or p-8 for containers",
+      "section_gap": "gap-12 or gap-16",
+      "grid_gap": "gap-6"
+    },
+    "components": {
+      "buttons": {
+        "style": "Sharp or slightly rounded (rounded-sm)",
+        "animation": "transform active:scale-95 transition-transform",
+        "shadow": "shadow-lg hover:shadow-xl"
+      },
+      "cards": {
+        "style": "Flat with 1px border, no shadow by default. Hover adds shadow and lift.",
+        "border_radius": "rounded-md",
+        "glass_effect": "backdrop-blur-xl bg-white/70 dark:bg-black/60 border-white/20"
+      },
+      "inputs": {
+        "style": "h-12 bg-background border-input focus:ring-2 focus:ring-primary/20",
+        "radius": "rounded-md"
+      }
+    },
+    "layout_strategies": {
+      "marketing": {
+        "grid": "Tetris Grid (Mode A)",
+        "hero": "Full width image with floating glassmorphism booking widget",
+        "features": "Bento grid with mixed span sizes"
+      },
+      "dashboard": {
+        "grid": "Control Room Grid (Mode B)",
+        "sidebar": "Fixed left, dark mode contrast",
+        "widgets": "Dense, data-heavy, high contrast borders"
+      }
+    },
+    "motion": {
+      "library": "framer-motion",
+      "transitions": {
+        "default": "type: 'spring', stiffness: 300, damping: 30",
+        "hover": "duration: 0.2s ease-out"
+      },
+      "effects": [
+        "Parallax on Hero Image",
+        "Staggered entrance for car lists",
+        "Tracing beam border on pricing cards"
+      ]
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "url": "https://images.unsplash.com/photo-1751831306758-659fa6e808ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxzdXYlMjBjYXIlMjBkcml2aW5nJTIwb24lMjBzY2VuaWMlMjByb2FkJTIwc3Vuc2V0fGVufDB8fHx8MTc2NjgyMzU0NXww&ixlib=rb-4.1.0&q=85",
+        "alt": "SUV driving on scenic road at sunset",
+        "usage": "Landing Page Hero Background"
+      },
+      "featured_cars": [
+        {
+          "url": "https://images.unsplash.com/photo-1615135902020-f499dc74b655?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzZWRhbiUyMGNhciUyMHNpZGUlMjB2aWV3JTIwc3R1ZGlvJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzY2ODIzNTQzfDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Luxury Sedan Interior Neon",
+          "category": "Luxury"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1590262720990-3f98e8715539?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxzdXYlMjBjYXIlMjBkcml2aW5nJTIwb24lMjBzY2VuaWMlMjByb2FkJTIwc3Vuc2V0fGVufDB8fHx8MTc2NjgyMzU0NXww&ixlib=rb-4.1.0&q=85",
+          "alt": "Black SUV on road",
+          "category": "SUV"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1650900579224-21d217ebc586?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzZWRhbiUyMGNhciUyMHNpZGUlMjB2aWV3JTIwc3R1ZGlvJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzY2ODIzNTQzfDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Car Headlights Close-up",
+          "category": "Detail"
+        }
+      ],
+      "trust": {
+        "url": "https://images.unsplash.com/photo-1576411666423-53e284986604?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBlcnNvbiUyMGhvbGRpbmclMjBjYXIlMjBrZXlzfGVufDB8fHx8MTc2NjgyMzU0Nnww&ixlib=rb-4.1.0&q=85",
+        "alt": "Hand holding car keys",
+        "usage": "Sign up / Trust section"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px or 2px, consistent across app"
+    }
+  },
+  "implementation_instructions": {
+    "general": [
+      "Use .js extension for all React files (NOT .tsx).",
+      "Do not use TypeScript interfaces.",
+      "Ensure all interactive elements have data-testid attributes.",
+      "Use 'sonner' for toast notifications.",
+      "Use 'lucide-react' for icons."
+    ],
+    "tailwind": {
+      "config_update": "Update tailwind.config.js with the provided colors and font families.",
+      "css_update": "Add @import for Google Fonts in index.css or via <link> in index.html."
+    },
+    "shadcn": {
+      "customization": "Override default radius to 0.3rem. Use 'zinc' or 'slate' as the base gray scale.",
+      "components": "Use Card, Button, Input, Select, Dialog, Sheet, Table from shadcn/ui."
+    }
+  },
+  "universal_guidelines": [
+    "Avoid generic centered layouts. Use asymmetry.",
+    "Dark colors must be solid, not gradients.",
+    "Use glassmorphism with backdrop-blur-xl for overlays.",
+    "No 'transition: all'. Animate specific properties.",
+    "Micro-animations on hover are mandatory."
+  ]
+}
