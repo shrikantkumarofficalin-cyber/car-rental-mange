@@ -124,7 +124,7 @@ const Cars = () => {
                 <SelectValue placeholder="Fuel Type" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Fuels</SelectItem>
+                <SelectItem value="all">All Fuels</SelectItem>
                 {fuelTypes.map(type => (
                   <SelectItem key={type} value={type}>{type}</SelectItem>
                 ))}
